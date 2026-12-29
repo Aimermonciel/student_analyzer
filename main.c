@@ -11,5 +11,6 @@ int main(int argc, char **argv) {
     sort_by_score(a, n);
     printf("\n按成绩降序:\n");
     for (int i = 0; i < n; i++) printf("%d %s %d\n", a[i].id, a[i].name, a[i].score);
+    printf("\n非空行数量: %d\n", count_nonblank(argv[1]));
     return 0;
 }
